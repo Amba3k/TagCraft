@@ -1,0 +1,105 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "error.unsupported_format" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Format .%@ wird nicht unterstützt" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Format .%@ is not supported" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "El formato .%@ no es compatible" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Le format .%@ n’est pas pris en charge" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Формат .%@ не поддерживается" } }
+      }
+    },
+    "error.write_failed" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speicherfehler: %@" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save failed: %@" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Error al guardar: %@" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Échec de l’enregistrement : %@" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Ошибка сохранения: %@" } }
+      }
+    },
+    "action.save" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Speichern" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrer" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Сохранить" } }
+      }
+    },
+    "action.cancel" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abbrechen" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cancel" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Cancelar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Annuler" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Отмена" } }
+      }
+    },
+    "action.apply" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Anwenden" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Apply" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Aplicar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Appliquer" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Применить" } }
+      }
+    },
+    "field.title" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Titel" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Title" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Título" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Titre" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Название" } }
+      }
+    },
+    "field.artist" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Künstler" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Artist" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Artista" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Artiste" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Исполнитель" } }
+      }
+    },
+    "field.album" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Album" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Album" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Álbum" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Album" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Альбом" } }
+      }
+    },
+    "field.genre" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Genre" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Genre" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Género" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Genre" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Жанр" } }
+      }
+    },
+    "field.year" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Jahr" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Year" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Año" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Année" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Год" } }
+      }
+    },
+    "field.artwork" : {
+      "localizations" : {
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Cover" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Artwork" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Portada" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Pochette" } },
+        "ru" : { "stringUnit" : { "state" : "translated", "value" : "Обложка" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

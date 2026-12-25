@@ -1,0 +1,28 @@
+# macOS & Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dmg
+*.zip
+*.dSYM.zip
+*.dSYM
+
+# Xcode user-specific state
+*.xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+project.xcworkspace/xcuserdata/
+.swiftpm/
+
+# Windows (Tauri / Node / Rust)
+windows/node_modules/
+windows/dist/
+windows/src-tauri/target/
+windows/src-tauri/gen/
